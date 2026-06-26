@@ -1,0 +1,542 @@
+
+*{
+    box-sizing: border-box;
+    
+}
+body{
+    margin: 0;
+    padding: 0;
+    
+}
+
+.container{
+    width: 80%;
+    margin: 0 auto;
+}
+
+.text-align{
+    text-align: center;
+}
+
+
+
+@font-face {
+    font-family:"avro";
+    src: url(../webfonts/Arvo-Regular.ttf);
+}
+
+
+@font-face {
+    font-family:"sans";
+    src: url(../webfonts/OpenSans_Condensed-Regular.ttf);
+}
+
+
+@font-face {
+    font-family:"avro-bold";
+    src: url(../webfonts/Arvo-Bold.ttf);
+}
+
+
+
+:root{
+    --first-font:"avro";
+--second-font:"sans";
+--third-font:"avro-bold";
+--first-color:
+rgb(51, 51, 51);
+--second-color:rgb(159, 163, 167);
+--background-color:"#FFFFFF"
+
+}
+
+
+
+.layout {  display: grid;
+    height: 200vh;
+    grid-template-columns: repeat(4 , 1fr);
+    grid-template-rows:1.1fr 1.1fr 1.1fr  0.5fr;
+    grid-auto-flow: row;
+    grid-template-areas:
+"iphone iphone rotary rotary "
+"our-brand i-mac  i-mac i-cloud "
+"games laptop laptop i-cloud"
+"Twitter much-Better vision  vision "
+    
+}
+  
+  
+  
+  
+  
+
+.span1{
+    color: var(--second-color);
+    font-family: var(--second-font);
+}
+
+
+h2{
+    font-family: var(--first-font);
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 400;
+    color: var(--first-color);
+}
+
+p{
+    font-family: var(--second-font);
+    font-weight: 400;
+    line-height: 26px;
+    font-size: 17px;
+    color: var(--second-color);
+}
+a{
+    font-family: var(--second-font);
+    font-weight: 700;
+    line-height: 26px;
+    font-size: 15px
+    ;
+}
+
+img{
+    width: 100%;
+    display: block;
+}
+
+
+
+.rotary{
+    grid-area: rotary; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #F7F8F9;
+    
+}
+
+
+.title{
+    width: 45%;
+    color: var(--first-color);
+    font-family: var(--first-font);
+    font-weight: 100;
+    font-size: 18px;
+    line-height: 60px;
+    
+}
+.rotary a{
+    color: #27B9C2;
+}
+
+
+.iphone{
+    grid-area: iphone;
+    display: flex;
+justify-content: space-around;
+align-items: center;
+}
+
+.iphone-content{
+    width: 30%;
+    
+    
+}
+
+.iphone-image{
+    width: 35%;
+    display: block;
+position: relative;
+top: 2rem;
+right: 1rem;
+    
+}
+
+.iphone-image img{
+    width: 100%;
+    vertical-align: middle;
+}
+
+
+
+.our-brand{
+    grid-area: our-brand;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   background-color: #F05638;
+
+}
+
+.our-brand-content{
+    width: 50%;
+}
+
+.our-brand-content h2{
+font-family: var(--third-font);
+color: #F7F8F9;
+}
+
+.our-brand-content a{
+    text-decoration: none;
+    color: #FFC80A;
+    font-family: var(--second-font);
+}
+
+
+.games{
+    grid-area: games;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+
+
+.games-image{
+    width:65%;
+    position: relative;
+    right: 2rem;
+}
+
+.games-content a{
+    text-decoration: none;
+    color: #27B9C2;
+}
+
+
+
+.i-mac{
+    grid-area: i-mac;
+    display: flex;
+    justify-content: space-around;
+    
+}
+
+.group1 {
+    width: 50%;
+   
+    display: flex;
+    flex-direction: column;
+    
+    justify-content: flex-end;
+    position: relative;
+  
+}
+
+.group1 span{
+    position: absolute;
+    top: 15%;
+    left: 20%;
+    font-family: var(--second-font);
+
+}
+.group1 h2{
+    position: absolute;
+    top: 19%;
+    left: 20%;
+
+}
+
+.group1-image{
+  transform: translatex(-160px);  
+    
+
+}
+
+.group2{
+ 
+    width: 50%;
+   
+   padding-right: 95px;
+}
+
+.group2-content{
+  transform: translatey(35px);
+}
+.group2 a{
+    text-decoration: none;
+    color: #27B9C2;
+}
+
+
+
+
+.Twitter{
+    grid-area: Twitter;
+    position: relative;
+    overflow: hidden;
+    background-color: #38D5F4;
+}
+
+.layer{
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    background-color: #35CFED;
+    position: absolute;
+    top: -10%;
+    left: 20%;
+  
+   
+   
+}
+.Twitter-image{
+ width:10%;
+    position: absolute;
+    top: 15%;
+    left: 45%;
+
+
+}
+
+.Twitter h2{
+    width: 50%;
+    color: white;
+    position: absolute;
+    top: 30%;
+    left: 25%;
+}
+
+
+
+.i-cloud{
+    grid-area: i-cloud; 
+    display: flex;
+    flex-direction: column;
+  align-items: center;
+  background-color: #8F76BC;
+}
+
+
+
+.i-cloud-header{
+    width: 40%;
+    position: relative;
+    
+ 
+}
+
+.layeer{
+    width: 370px;
+    height:370px;
+    border-radius: 50%;
+    background-color: #8166B0;
+    position: absolute;
+    top: 50px;
+    right:-110px ;
+  
+    
+}
+
+.header-content{
+    position: absolute;
+   top: 80px;
+   left: 30px;
+  border: 1px solid #c0a7eb;
+  border-radius: 10px;
+  padding: 0 9px;
+  background-color: #8F76BC;
+}
+
+.header-content i{
+    color: #FFC80A;
+    margin: 5px;
+    font-weight: 700;
+    font-size: 10px;
+    line-height: 10px;
+}
+
+.header-content span{
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 13px;
+    line-height: 23px;
+    font-family: var(--second-font);
+}
+
+.i-cloud-image{
+    width: 150%;
+    position: absolute;
+    top: 120px;
+    right: -35px;
+   
+    
+}
+
+.meet{
+  position: absolute;
+  top: 360px;
+  right:55px;
+  color: #FFFFFF;
+  font-family: var(--second-font);
+}
+
+ 
+
+
+.i-cloud-content{
+    width: 63%;
+   transform: translate(10px,420px);
+}
+
+.i-cloud-content h2{
+    font-family: var(--third-font);
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 36px;
+    margin-bottom: 10px;
+}
+
+.i-cloud-content a{
+    text-decoration: none;
+    color: black;
+    border: 1px solid transparent;
+    border-radius: 20px;
+    padding: 12px 25px;
+    background-color: #FFC80A;
+  
+}
+
+.i-cloud-content p{
+    color: #F7F8F9;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.muchbetter{
+    grid-area:  muchbetter;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.muchbetter span{
+    color: white;
+    border: 1px solid transparent;
+border-radius: 5px;
+padding:0 12px;
+background-color: #7BC424;
+    font-weight: 700;
+    font-size: 10px;
+    line-height: 20px;
+}
+
+
+.vision{
+    grid-area: vision;
+    background-color: #2C2C2C;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    align-content: center;
+    flex-basis: content;
+   
+    overflow: hidden;
+    padding: 0 30px;
+
+}
+
+.vision-image{
+  
+    
+    width: 40%;
+    transform: translate(-50px);
+}
+
+.vision h2{
+   
+   
+   width: 30%;
+   transform: translate(-50px);
+   color: white;
+}
+
+
+
+.laptop{
+    grid-area: laptop;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   position: relative;
+   background-color: #93B6B7;
+}
+
+.laptop span{
+    border: 1px solid transparent;
+    font-weight: 700;
+    font-size: 8px;
+    line-height: 20px;
+    color: white;
+    background-color: #FA684F;
+    border-radius: 5px;
+    padding:0 8px;
+    transform: translate(-300px ,10px);
+ 
+}
+
+.laptop h2{
+    font-family: var(--third-font);
+    color: #FFFFFF;
+}
+
+.laptop-image{
+    transform: translate(-100px , 30px);
+    width: 90%;
+}
+
+
+
+
+
+
+
+@media (min-width:600px) {
+    .layout {  display: grid;
+        
+        grid-template-areas:
+        "rotary rotary"
+          "iphone iphone"
+          "our-brand  games"
+          "i-mac  i-mac   "
+          "Twitter icloud"
+           "laptop icloud"
+           " muchbetter  muchbetter"
+           "vision vision";
+      }
+      
+    
+}
+
+
+
+@media (min-width:1000px) {
+    .layout {  display: grid;
+       
+        grid-template-areas:
+       "iphone iphone rotary rotary"
+      "our-brand i-mac i-mac i-cloud"
+      "games laptop laptop i-cloud"
+      "Twitter  muchbetter vision vision";
+      }
+      
+    
+}
+

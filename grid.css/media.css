@@ -1,0 +1,82 @@
+/*small*/
+@media screen and(min-width:640px) {
+    .sm-100{
+        width: 100%        !important;    
+    }
+    .sm-50{
+        width: 50%                !important;
+    }
+    .sm-33{
+        width: 33.3%                !important;
+    }
+    .sm-25{
+        width: 25%                    !important;
+    }
+
+}
+
+/*mediam*/
+@media screen and(min-width:768px) {
+    .md-100{
+        width: 100%        !important;    
+    }
+    .md-50{
+        width: 50%                !important;
+    }
+    .md-33{
+        width: 33.3%                !important;
+    }
+    .md-25{
+        width: 25%                    !important;
+    }
+
+}
+/*large*/
+@media screen and(min-width:1024px) {
+    .la-100{
+        width: 100%        !important;    
+    }
+    .la-50{
+        width: 50%                !important;
+    }
+    .la-33{
+        width: 33.3%                !important;
+    }
+    .la-25{
+        width: 25%                    !important;
+    }
+}
+
+/*x-large*/
+@media screen and(min-width:1280px) {
+    .xla-100{
+        width: 100%        !important;    
+    }
+    .xla-50{
+        width: 50%                !important;
+    }
+    .xla-33{
+        width: 33.3%                !important;
+    }
+    .xla-25{
+        width: 25%                    !important;
+    }
+    
+
+}
+
+/*2x-large*/
+@media screen and(min-width:1536px) {
+    .xxla-100{
+        width: 100%        !important;    
+    }
+    .xxla-50{
+        width: 50%                !important;
+    }
+    .xxla-33{
+        width: 33.3%                !important;
+    }
+    .xxla-25{
+        width: 25%                    !important;
+    }
+}
